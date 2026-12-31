@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; media-src blob: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>小艺物料台 · 4.3</title>
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<header>
+  <button class="ic mobile" id="hamb" aria-label="物料分类" data-icon="menu"><span>分类</span></button>
+  <div class="brand">
+    <svg viewBox="0 0 36 36" width="34" height="34"><defs><linearGradient id="lg" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#688cff"/><stop offset="1" stop-color="#3155df"/></linearGradient></defs><rect width="36" height="36" rx="10" fill="url(#lg)"/><g stroke="white" stroke-width="2.7" stroke-linecap="round"><path d="M8.8 12h1.4m4.2 0h1.4m4.2 0h1.4m4.2 0H27M8.8 18h1.4m4.2 0h1.4m4.2 0h1.4m4.2 0H27M12 24h12"/></g></svg>
+    <strong>小艺物料台</strong><small>4.3</small>
+  </div>
+  <button class="project ghost" id="project" title="项目设置"></button>
+  <div class="actions">
+    <button class="ic" title="撤销上次操作 (Ctrl+Z)" id="undo" data-icon="undo" aria-label="撤销"></button>
+    <button class="btn ghost" id="board" data-icon="keyboard" title="键盘预览"><span>键盘预览</span></button>
+    <span class="sep"></span>
+    <button class="btn" id="import" data-icon="upload" title="导入物料"><span>导入物料</span></button>
+    <button class="btn blue" id="export" data-icon="download" title="导出 ZIP"><span>导出 ZIP</span></button>
+  </div>
+</header>
+<div id="scrim"></div>
+<main>
+  <aside id="sidebar">
+    <nav id="nav"></nav>
+    <div id="progress"></div>
+    <button class="ghost local" id="help" data-icon="shield">本地处理 · 使用说明</button>
+  </aside>
+  <section id="library">
+    <div class="toolbar">
+      <div class="heading"><h1 id="heading"></h1><span id="count"></span></div>
+      <div class="search"><span data-icon="search"></span><input type="text" id="query" autocomplete="off" aria-label="全局搜索" placeholder="搜索全部物料或文件名"><kbd>/</kbd><button id="clear" class="ic" aria-label="清空搜索" data-icon="x" hidden></button></div>
+      <div class="filter" data-icon="filter"><select id="filter" aria-label="筛选物料"></select></div>
+    </div>
+    <div id="notice" hidden></div>
+    <div id="scroll"><div id="list"></div></div>
+    <div id="foot"></div>
+  </section>
+  <aside id="detail"></aside>
+</main>
+<div id="dropHint" hidden>松开以导入物料</div>
+<dialog id="modal" aria-labelledby="dialogtitle"></dialog>
+<div id="toast" role="status"></div>
+<input type="file" id="single" hidden>
+<input type="file" id="many" multiple accept=".svg,.png,.mp4" hidden>
+<input type="file" id="folder" multiple webkitdirectory hidden>
+<script>
+const SOURCES=/*__DATA__*/;
+/*__JS__*/
+</script>
+</body>
+</html>

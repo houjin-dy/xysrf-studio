@@ -1,0 +1,2038 @@
+[
+  {
+    "id": "btn_keyboard_key_normal_normal.9.png",
+    "name": "正常按键背景正常态",
+    "group": 1,
+    "row": 3,
+    "size": "（手机竖屏26键）W30*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_key_normal_pressed.9.png",
+    "name": "正常按键背景点击态",
+    "group": 1,
+    "row": 4,
+    "size": "（手机竖屏26键）W30*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_key_functional_normal.9.png",
+    "name": "功能按键背景正常态",
+    "group": 1,
+    "row": 5,
+    "size": "（手机竖屏26键）W49*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_key_functional_pressed.9.png",
+    "name": "功能按键背景点击态",
+    "group": 1,
+    "row": 6,
+    "size": "（手机竖屏26键）W49*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_space_icon_mic.svg",
+    "name": "空格按键上的语音icon",
+    "group": 1,
+    "row": 7,
+    "size": "（不用乘倍数，直接使用）W80*H20dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_spacekey_normal_normal.9.png",
+    "name": "空格按键背景正常态",
+    "group": 1,
+    "row": 8,
+    "size": "（手机竖屏26键）W89*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_spacekey_normal_pressed.9.png",
+    "name": "空格按键背景点击态",
+    "group": 1,
+    "row": 9,
+    "size": "（手机竖屏26键）W89*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "keyboard_background.png",
+    "name": "键盘背景图",
+    "group": 1,
+    "row": 10,
+    "size": "（手机竖屏）w360dp * h277dp",
+    "dirs": [
+      "drawable-xxhdpi",
+      "drawable-night-xxhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "keyboard_background_secondary.png",
+    "name": "二级页面背景图（menu页面）",
+    "group": 1,
+    "row": 11,
+    "size": "（手机竖屏）w360dp * h277dp",
+    "dirs": [
+      "drawable-xxhdpi",
+      "drawable-night-xxhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "more_option_button.png",
+    "name": "menu小艺icon图标",
+    "group": 1,
+    "row": 13,
+    "size": "（手机竖屏）W24*H24dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "keyboard_suggestion_background.9.png",
+    "name": "功能栏背景图",
+    "group": 1,
+    "row": 14,
+    "size": "（手机竖屏）W360*H43dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_shift.svg",
+    "name": "shift按键正常态",
+    "group": 1,
+    "row": 15,
+    "size": "（手机竖屏26键）icon大小W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_shift_locked.svg",
+    "name": "shift按键上档(点击一次 大写)",
+    "group": 1,
+    "row": 16,
+    "size": "（手机竖屏26键）icon大小W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_shift_locked_locked.svg",
+    "name": "shift按键锁定（连续点击两次 大写 锁定）",
+    "group": 1,
+    "row": 17,
+    "size": "（手机竖屏26键）icon大小W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_delete.svg",
+    "name": "删除按键",
+    "group": 1,
+    "row": 18,
+    "size": "（手机竖屏26键）icon大小W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_space_line.9.png",
+    "name": "空格按键上的空格横线图标",
+    "group": 1,
+    "row": 19,
+    "size": "（不用乘倍数，直接使用）W80*H14dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_return.svg",
+    "name": "回车按键",
+    "group": 1,
+    "row": 20,
+    "size": "（手机竖屏26键）icon大小W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_search.png",
+    "name": "回车按键search icon",
+    "group": 1,
+    "row": 21,
+    "size": "（手机竖屏26键）icon大小W24*H24dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_emoji.svg",
+    "name": "按键emoji icon",
+    "group": 1,
+    "row": 22,
+    "size": "（手机竖屏）icon大小W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_zh_en.svg",
+    "name": "中/英切换icon（需包含右上角地球按键）",
+    "group": 1,
+    "row": 23,
+    "size": "（手机竖屏）icon大小W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_en_zh.svg",
+    "name": "英/中切换icon（需包含右上角地球按键）",
+    "group": 1,
+    "row": 24,
+    "size": "（手机竖屏）icon大小W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "icon_small_language.png",
+    "name": "日语键盘地球icon",
+    "group": 1,
+    "row": 25,
+    "size": "（手机竖屏）W10*H10dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_key_t9_normal.9.png",
+    "name": "9键键盘左侧选音区域按键背景 正常态",
+    "group": 1,
+    "row": 32,
+    "size": "（手机竖屏）W59*H41dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_key_t9_pressed.9.png",
+    "name": "9键键盘左侧选音区域按键背景 点击态",
+    "group": 1,
+    "row": 33,
+    "size": "（手机竖屏）W59*H41dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "keyboard_t9_left_bg.9.png",
+    "name": "9键键盘左侧选音区域大背景",
+    "group": 1,
+    "row": 34,
+    "size": "（手机竖屏）W59*H164dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "morekey_background_pressed.9.png",
+    "name": "点击态背景图",
+    "group": 1,
+    "row": 36,
+    "size": "（手机竖屏）W42*H54dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "morekey_background_normal.9.png",
+    "name": "正常态背景图",
+    "group": 1,
+    "row": 37,
+    "size": "（手机竖屏）W42*H54dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "morekey_popup_bg.9.png",
+    "name": "大背景图",
+    "group": 1,
+    "row": 38,
+    "size": "（手机竖屏）W126*H54dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_key_preview_bg.9.png",
+    "name": "26键键盘按键气泡背景图",
+    "group": 1,
+    "row": 42,
+    "size": "（手机竖屏）W42*H54dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_key_t9_preview_bg.9.png",
+    "name": "9键键盘按键气泡背景图",
+    "group": 1,
+    "row": 43,
+    "size": "（手机竖屏）W64*H83dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "keyboard_background_float.png",
+    "name": "悬浮键盘背景图",
+    "group": 1,
+    "row": 51,
+    "size": "（手机竖屏）W310*H238dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "bg_float_keyboard_top.9.png",
+    "name": "悬浮键盘头部区域背景",
+    "group": 1,
+    "row": 52,
+    "size": "（手机竖屏）W310*H73dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi",
+      "drawable-xxhdpi",
+      "drawable-night-xxhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "bg_float_keyboard_top_handwriting_full.9.png",
+    "name": "悬浮键盘头部区域背景 全屏手写时",
+    "group": 1,
+    "row": 53,
+    "size": "（手机竖屏）W310*H73dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi",
+      "drawable-xxhdpi",
+      "drawable-night-xxhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "bg_float_keyboard_middle.9.png",
+    "name": "悬浮键盘menu页头部背景",
+    "group": 1,
+    "row": 54,
+    "size": "（手机竖屏）W310*H73dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "composing_edit_background.9.png",
+    "name": "拼音编辑背景图（普通键盘）",
+    "group": 1,
+    "row": 58,
+    "size": "（手机竖屏）W51*H51dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "float_composing_edit_background.9.png",
+    "name": "拼音编辑背景图（悬浮键盘）",
+    "group": 1,
+    "row": 59,
+    "size": "（手机竖屏）W51*H51dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_edit_close.svg",
+    "name": "拼音view关闭icon",
+    "group": 1,
+    "row": 60,
+    "size": "（手机竖屏）icon大小W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "composing_background.9.png",
+    "name": "拼音View背景图（普通键盘）",
+    "group": 1,
+    "row": 63,
+    "size": "（手机竖屏）W63*H32dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi",
+      "drawable-xxhdpi",
+      "drawable-night-xxhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "handwriting_mode_background.9.png",
+    "name": "悬浮键盘手写模式view背景图",
+    "group": 1,
+    "row": 64,
+    "size": "（手机竖屏）W25*H25dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "cloud_word_background.9.png",
+    "name": "云词背景图（普通键盘）",
+    "group": 1,
+    "row": 65,
+    "size": "（手机竖屏）W63*H32dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi",
+      "drawable-xxhdpi",
+      "drawable-night-xxhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "emoji_bottom_background.9.png",
+    "name": "emoji页底部tab背景图",
+    "group": 1,
+    "row": 71,
+    "size": "（手机竖屏）W360*H50dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "emoji_btn_del_bg.9.png",
+    "name": "emoji删除按钮背景图",
+    "group": 1,
+    "row": 73,
+    "size": "（手机竖屏）W54*H28dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "clipboard_item_bg.9.png",
+    "name": "每条剪贴板背景图",
+    "group": 1,
+    "row": 109,
+    "size": "（手机竖屏）W42*H42dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "clipboard_bottom_bg.9.png",
+    "name": "剪贴板底部item背景",
+    "group": 1,
+    "row": 110,
+    "size": "（手机竖屏）W360*H50dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "keyboard_preview.png",
+    "name": "键盘预览图",
+    "group": 1,
+    "row": 115,
+    "size": "（手机竖屏）W360*H234dp",
+    "dirs": [
+      "drawable-xxhdpi",
+      "drawable-night-xxhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_shfit_key_normal.9.png",
+    "name": "shift功能按键背景正常态",
+    "group": 2,
+    "row": 3,
+    "size": "（手机竖屏26键）W42*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_shfit_key_pressed.9.png",
+    "name": "shift功能按键背景点击态",
+    "group": 2,
+    "row": 4,
+    "size": "（手机竖屏26键）W42*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_symbol_key_normal.9.png",
+    "name": "符号功能按键背景正常态",
+    "group": 2,
+    "row": 5,
+    "size": "（手机竖屏26键）W49*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_symbol_key_pressed.9.png",
+    "name": "符号功能按键背景点击态",
+    "group": 2,
+    "row": 6,
+    "size": "（手机竖屏26键）W49*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_zh_en_key_normal.9.png",
+    "name": "中/英功能按键背景正常态",
+    "group": 2,
+    "row": 7,
+    "size": "（手机竖屏26键）W49*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_zh_en_key_pressed.9.png",
+    "name": "中/英功能按键背景点击态",
+    "group": 2,
+    "row": 8,
+    "size": "（手机竖屏26键）W49*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_comma_key_normal.9.png",
+    "name": "逗号功能按键背景正常态",
+    "group": 2,
+    "row": 9,
+    "size": "（手机竖屏26键）W35*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_comma_key_pressed.9.png",
+    "name": "逗号功能按键背景点击态",
+    "group": 2,
+    "row": 10,
+    "size": "（手机竖屏26键）W35*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_long_space_key_normal.9.png",
+    "name": "长空格按键背景正常态",
+    "group": 2,
+    "row": 11,
+    "size": "（手机竖屏中文符号）W168*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_long_space_key_pressed.9.png",
+    "name": "长空格按键背景点击态",
+    "group": 2,
+    "row": 12,
+    "size": "（手机竖屏中文符号）W168*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_short_space_key_normal.9.png",
+    "name": "短空格按键背景正常态",
+    "group": 2,
+    "row": 13,
+    "size": "（手机竖屏中文9键）W68*H52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_short_space_key_pressed.9.png",
+    "name": "短空格按键背景点击态",
+    "group": 2,
+    "row": 14,
+    "size": "（手机竖屏中文9键）W68*H52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_period_key_normal.9.png",
+    "name": "句号功能按键背景正常态",
+    "group": 2,
+    "row": 15,
+    "size": "（手机竖屏26键）W30*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_period_key_pressed.9.png",
+    "name": "句号功能按键背景点击态",
+    "group": 2,
+    "row": 16,
+    "size": "（手机竖屏26键）W30*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_123_key_normal.9.png",
+    "name": "123功能按键背景正常态",
+    "group": 2,
+    "row": 17,
+    "size": "（手机竖屏26键）W35*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_123_key_pressed.9.png",
+    "name": "123功能按键背景点击态",
+    "group": 2,
+    "row": 18,
+    "size": "（手机竖屏26键）W35*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_enter_key_normal.9.png",
+    "name": "回车功能按键背景正常态",
+    "group": 2,
+    "row": 19,
+    "size": "（手机竖屏26键）W49*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_enter_key_pressed.9.png",
+    "name": "回车功能按键背景点击态",
+    "group": 2,
+    "row": 20,
+    "size": "（手机竖屏26键）W49*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_del_key_normal.9.png",
+    "name": "删除功能按键背景正常态",
+    "group": 2,
+    "row": 21,
+    "size": "（手机竖屏26键）W44*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_del_key_pressed.9.png",
+    "name": "删除功能按键背景点击态",
+    "group": 2,
+    "row": 22,
+    "size": "（手机竖屏26键）W44*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_t9_clear_key_normal.9.png",
+    "name": "9键“清空”功能按键背景正常态",
+    "group": 2,
+    "row": 23,
+    "size": "（手机竖屏9键）W59*H52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_t9_clear_key_pressed.9.png",
+    "name": "9键“清空”功能按键背景点击态",
+    "group": 2,
+    "row": 24,
+    "size": "（手机竖屏9键）W59*H52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_t9_enter_key_normal.9.png",
+    "name": "9键“回车”功能按键背景正常态",
+    "group": 2,
+    "row": 25,
+    "size": "（手机竖屏9键）W59*H108dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_t9_enter_key_pressed.9.png",
+    "name": "9键“回车”功能按键背景点击态",
+    "group": 2,
+    "row": 26,
+    "size": "（手机竖屏9键）W59*H108dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_123_middle_dot_key_normal.9.png",
+    "name": "123数字键盘右侧“.”符号背景正常态",
+    "group": 2,
+    "row": 27,
+    "size": "（手机竖屏数字键）W59*H52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_123_middle_dot_key_pressed.9.png",
+    "name": "123数字键盘右侧“.”符号背景点击态",
+    "group": 2,
+    "row": 28,
+    "size": "（手机竖屏数字键）W59*H52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_123_commercial_at_key_normal.9.png",
+    "name": "123数字键盘右侧“@”符号背景正常态",
+    "group": 2,
+    "row": 29,
+    "size": "（手机竖屏数字键）W59*H52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_123_commercial_at_key_pressed.9.png",
+    "name": "123数字键盘右侧“@”符号背景点击态",
+    "group": 2,
+    "row": 30,
+    "size": "（手机竖屏数字键）W59*H52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_more_symbols_key_normal.9.png",
+    "name": "符号键盘“更多”功能按键正常态",
+    "group": 2,
+    "row": 31,
+    "size": "（手机竖屏符号）W42*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_more_symbols_key_pressed.9.png",
+    "name": "符号键盘“更多”功能按键点击态",
+    "group": 2,
+    "row": 32,
+    "size": "（手机竖屏符号）W42*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_return_key_normal.9.png",
+    "name": "符号键盘“返回”功能按键正常态",
+    "group": 2,
+    "row": 33,
+    "size": "（手机竖屏符号）W49*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_return_key_pressed.9.png",
+    "name": "符号键盘“返回”功能按键点击态",
+    "group": 2,
+    "row": 34,
+    "size": "（手机竖屏符号）W49*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyborad_hand_write_full_half_key_normal.9.png",
+    "name": "手写“全/半”功能按键正常态",
+    "group": 2,
+    "row": 35,
+    "size": "（手机竖屏手写）W36*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyborad_hand_write_full_half_key_pressed.9.png",
+    "name": "手写“全/半”功能按键点击态",
+    "group": 2,
+    "row": 36,
+    "size": "（手机竖屏手写）W36*H44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_full_half.svg",
+    "name": "手写全/半切换icon",
+    "group": 2,
+    "row": 38,
+    "size": "以icon形式呈现时，icon大小统一为\n（手机竖屏）W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_half_full.svg",
+    "name": "手写半/全切换icon",
+    "group": 2,
+    "row": 39,
+    "size": "以icon形式呈现时，icon大小统一为\n（手机竖屏）W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_symbols.svg",
+    "name": "“符号”按键icon",
+    "group": 2,
+    "row": 40,
+    "size": "以icon形式呈现时，icon大小统一为\n（手机竖屏）W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_single_symbols.svg",
+    "name": "“符”按键icon",
+    "group": 2,
+    "row": 41,
+    "size": "以icon形式呈现时，icon大小统一为\n（手机竖屏）W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_participle.svg",
+    "name": "26键中文 “分词”按键icon",
+    "group": 2,
+    "row": 42,
+    "size": "以icon形式呈现时，icon大小统一为\n（手机竖屏）W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_more_symbols.svg",
+    "name": "符号页\"更多\"按键icon",
+    "group": 2,
+    "row": 43,
+    "size": "以icon形式呈现时，icon大小统一为\n（手机竖屏）W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_number_123.svg",
+    "name": "“123”数字键盘按键icon",
+    "group": 2,
+    "row": 44,
+    "size": "以icon形式呈现时，icon大小统一为\n（手机竖屏）W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_t9_clear_composing.svg",
+    "name": "9键\"清空\"按键icon",
+    "group": 2,
+    "row": 45,
+    "size": "以icon形式呈现时，icon大小统一为\n（手机竖屏）W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_symbols_return.svg",
+    "name": "符号页“返回”按键icon",
+    "group": 2,
+    "row": 46,
+    "size": "以icon形式呈现时，icon大小统一为\n（手机竖屏）W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_go.svg",
+    "name": "回车按键“go”icon",
+    "group": 2,
+    "row": 47,
+    "size": "以icon形式呈现时，icon大小统一为\n（手机竖屏）W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_next.svg",
+    "name": "回车按键“下一步”icon",
+    "group": 2,
+    "row": 48,
+    "size": "以icon形式呈现时，icon大小统一为\n（手机竖屏）W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_previous.svg",
+    "name": "回车按键“上一步”icon",
+    "group": 2,
+    "row": 49,
+    "size": "以icon形式呈现时，icon大小统一为\n（手机竖屏）W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_done.svg",
+    "name": "回车按键“完成”icon",
+    "group": 2,
+    "row": 50,
+    "size": "以icon形式呈现时，icon大小统一为\n（手机竖屏）W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_send.svg",
+    "name": "回车按键“发送”icon",
+    "group": 2,
+    "row": 51,
+    "size": "以icon形式呈现时，icon大小统一为\n（手机竖屏）W24*H24dp",
+    "dirs": [
+      "drawable",
+      "drawable-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "ic_space_line_and_mic.png",
+    "name": "空格线段+语音键",
+    "group": 2,
+    "row": 52,
+    "size": "手机竖屏w40dp * h22dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column1_key_t9_normal.9.png",
+    "name": "9键-分词",
+    "group": 2,
+    "row": 54,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column1_key_t9_pressed.9.png",
+    "name": "9键-分词",
+    "group": 2,
+    "row": 55,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column2_key_t9_normal.9.png",
+    "name": "9键-ABC",
+    "group": 2,
+    "row": 56,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column2_key_t9_pressed.9.png",
+    "name": "9键-ABC",
+    "group": 2,
+    "row": 57,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column3_key_t9_normal.9.png",
+    "name": "9键-DEF",
+    "group": 2,
+    "row": 58,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column3_key_t9_pressed.9.png",
+    "name": "9键-DEF",
+    "group": 2,
+    "row": 59,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column1_key_t9_normal.9.png",
+    "name": "9键-GHI",
+    "group": 2,
+    "row": 60,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column1_key_t9_pressed.9.png",
+    "name": "9键-GHI",
+    "group": 2,
+    "row": 61,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column2_key_t9_normal.9.png",
+    "name": "9键-JKL",
+    "group": 2,
+    "row": 62,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column2_key_t9_pressed.9.png",
+    "name": "9键-JKL",
+    "group": 2,
+    "row": 63,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column3_key_t9_normal.9.png",
+    "name": "9键-MNO",
+    "group": 2,
+    "row": 64,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column3_key_t9_pressed.9.png",
+    "name": "9键-MNO",
+    "group": 2,
+    "row": 65,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column1_key_t9_normal.9.png",
+    "name": "9键-PQRS",
+    "group": 2,
+    "row": 66,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column1_key_t9_pressed.9.png",
+    "name": "9键-PQRS",
+    "group": 2,
+    "row": 67,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column2_key_t9_normal.9.png",
+    "name": "9键-TUV",
+    "group": 2,
+    "row": 68,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column2_key_t9_pressed.9.png",
+    "name": "9键-TUV",
+    "group": 2,
+    "row": 69,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column3_key_t9_normal.9.png",
+    "name": "9键-WXYZ",
+    "group": 2,
+    "row": 70,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column3_key_t9_pressed.9.png",
+    "name": "9键-WXYZ",
+    "group": 2,
+    "row": 71,
+    "size": "手机竖屏w68dp * h52dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column1_key_normal.9.png",
+    "name": "26键-Q",
+    "group": 2,
+    "row": 72,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column1_key_pressed.9.png",
+    "name": "26键-Q",
+    "group": 2,
+    "row": 73,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column2_key_normal.9.png",
+    "name": "26键-W",
+    "group": 2,
+    "row": 74,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column2_key_pressed.9.png",
+    "name": "26键-W",
+    "group": 2,
+    "row": 75,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column3_key_normal.9.png",
+    "name": "26键-E",
+    "group": 2,
+    "row": 76,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column3_key_pressed.9.png",
+    "name": "26键-E",
+    "group": 2,
+    "row": 77,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column4_key_normal.9.png",
+    "name": "26键-R",
+    "group": 2,
+    "row": 78,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column4_key_pressed.9.png",
+    "name": "26键-R",
+    "group": 2,
+    "row": 79,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column5_key_normal.9.png",
+    "name": "26键-T",
+    "group": 2,
+    "row": 80,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column5_key_pressed.9.png",
+    "name": "26键-T",
+    "group": 2,
+    "row": 81,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column6_key_normal.9.png",
+    "name": "26键-Y",
+    "group": 2,
+    "row": 82,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column6_key_pressed.9.png",
+    "name": "26键-Y",
+    "group": 2,
+    "row": 83,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column7_key_normal.9.png",
+    "name": "26键-U",
+    "group": 2,
+    "row": 84,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column7_key_pressed.9.png",
+    "name": "26键-U",
+    "group": 2,
+    "row": 85,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column8_key_normal.9.png",
+    "name": "26键-I",
+    "group": 2,
+    "row": 86,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column8_key_pressed.9.png",
+    "name": "26键-I",
+    "group": 2,
+    "row": 87,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column9_key_normal.9.png",
+    "name": "26键-O",
+    "group": 2,
+    "row": 88,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column9_key_pressed.9.png",
+    "name": "26键-O",
+    "group": 2,
+    "row": 89,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column10_key_normal.9.png",
+    "name": "26键-P",
+    "group": 2,
+    "row": 90,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row1_column10_key_pressed.9.png",
+    "name": "26键-P",
+    "group": 2,
+    "row": 91,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column1_key_normal.9.png",
+    "name": "26键-A",
+    "group": 2,
+    "row": 92,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column1_key_pressed.9.png",
+    "name": "26键-A",
+    "group": 2,
+    "row": 93,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column2_key_normal.9.png",
+    "name": "26键-S",
+    "group": 2,
+    "row": 94,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column2_key_pressed.9.png",
+    "name": "26键-S",
+    "group": 2,
+    "row": 95,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column3_key_normal.9.png",
+    "name": "26键-D",
+    "group": 2,
+    "row": 96,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column3_key_pressed.9.png",
+    "name": "26键-D",
+    "group": 2,
+    "row": 97,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column4_key_normal.9.png",
+    "name": "26键-F",
+    "group": 2,
+    "row": 98,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column4_key_pressed.9.png",
+    "name": "26键-F",
+    "group": 2,
+    "row": 99,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column5_key_normal.9.png",
+    "name": "26键-G",
+    "group": 2,
+    "row": 100,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column5_key_pressed.9.png",
+    "name": "26键-G",
+    "group": 2,
+    "row": 101,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column6_key_normal.9.png",
+    "name": "26键-H",
+    "group": 2,
+    "row": 102,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column6_key_pressed.9.png",
+    "name": "26键-H",
+    "group": 2,
+    "row": 103,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column7_key_normal.9.png",
+    "name": "26键-J",
+    "group": 2,
+    "row": 104,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column7_key_pressed.9.png",
+    "name": "26键-J",
+    "group": 2,
+    "row": 105,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column8_key_normal.9.png",
+    "name": "26键-K",
+    "group": 2,
+    "row": 106,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column8_key_pressed.9.png",
+    "name": "26键-K",
+    "group": 2,
+    "row": 107,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column9_key_normal.9.png",
+    "name": "26键-L",
+    "group": 2,
+    "row": 108,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row2_column9_key_pressed.9.png",
+    "name": "26键-L",
+    "group": 2,
+    "row": 109,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column1_key_normal.9.png",
+    "name": "26键-Z",
+    "group": 2,
+    "row": 110,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column1_key_pressed.9.png",
+    "name": "26键-Z",
+    "group": 2,
+    "row": 111,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column2_key_normal.9.png",
+    "name": "26键-X",
+    "group": 2,
+    "row": 112,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column2_key_pressed.9.png",
+    "name": "26键-X",
+    "group": 2,
+    "row": 113,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column3_key_normal.9.png",
+    "name": "26键-C",
+    "group": 2,
+    "row": 114,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column3_key_pressed.9.png",
+    "name": "26键-C",
+    "group": 2,
+    "row": 115,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column4_key_normal.9.png",
+    "name": "26键-V",
+    "group": 2,
+    "row": 116,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column4_key_pressed.9.png",
+    "name": "26键-V",
+    "group": 2,
+    "row": 117,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column5_key_normal.9.png",
+    "name": "26键-B",
+    "group": 2,
+    "row": 118,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column5_key_pressed.9.png",
+    "name": "26键-B",
+    "group": 2,
+    "row": 119,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column6_key_normal.9.png",
+    "name": "26键-N",
+    "group": 2,
+    "row": 120,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column6_key_pressed.9.png",
+    "name": "26键-N",
+    "group": 2,
+    "row": 121,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column7_key_normal.9.png",
+    "name": "26键-M",
+    "group": 2,
+    "row": 122,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "btn_keyboard_row3_column7_key_pressed.9.png",
+    "name": "26键-M",
+    "group": 2,
+    "row": 123,
+    "size": "手机竖屏w30dp * h44dp",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "keyboard_background_video.mp4",
+    "name": "动态背景视频",
+    "group": 2,
+    "row": 124,
+    "size": "（不用乘倍数，直接使用）\nw1080dp * h831dp",
+    "dirs": [
+      "raw",
+      "raw-night"
+    ],
+    "files": {}
+  },
+  {
+    "id": "key_anim_common_img.png",
+    "name": "按键动效图片",
+    "group": 2,
+    "row": 126,
+    "size": "尺寸根据按键背景大小自行设计",
+    "dirs": [
+      "drawable-xhdpi",
+      "drawable-night-xhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "more_suggestion_bg.png",
+    "name": "更多候选词界面大背景图",
+    "group": 2,
+    "row": 127,
+    "size": "手机竖屏w360dp * h277dp",
+    "dirs": [
+      "drawable-xxhdpi",
+      "drawable-night-xxhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "more_symbols_bg.png",
+    "name": "更多符号页界面大背景图",
+    "group": 2,
+    "row": 128,
+    "size": "手机竖屏w360dp * h277dp",
+    "dirs": [
+      "drawable-xxhdpi",
+      "drawable-night-xxhdpi"
+    ],
+    "files": {}
+  },
+  {
+    "id": "board_emoji_background.png",
+    "name": "emoji界面的大背景图",
+    "group": 2,
+    "row": 129,
+    "size": "手机竖屏w360dp * h277dp",
+    "dirs": [
+      "drawable-xxhdpi",
+      "drawable-night-xxhdpi"
+    ],
+    "files": {}
+  }
+]
